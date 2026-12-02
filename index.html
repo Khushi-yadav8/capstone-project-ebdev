@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sprout & Spoon — feel-good food, delivered fresh.">
+  <title>Sprout & Spoon | Fresh food, happy days</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="announcement"><span>✦</span> GOOD FOOD, GOOD MOOD — free delivery on your first order <span>✦</span></div>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="Sprout and Spoon home">
+      <span class="brand-mark">s<span>+</span></span>
+      <span class="brand-name">sprout<span>&</span>spoon</span>
+    </a>
+    <nav class="main-nav" id="mainNav">
+      <a class="active" href="#menu">Explore menu</a>
+      <a href="#how">How it works</a>
+      <a href="#about">Our promise</a>
+    </nav>
+    <div class="header-actions">
+      <button class="location-pill" aria-label="Delivery location"><span>⌖</span><span><small>Delivering to</small><b>Gurugram, India</b></span><span class="chevron">⌄</span></button>
+      <button class="cart-button" id="cartButton" aria-label="Open shopping bag">Bag <span class="cart-count" id="cartCount">0</span></button>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-dot"></span> FRESHLY MADE. THOUGHTFULLY DELIVERED.</div>
+        <h1>A little green<br>goes a <em>long way.</em></h1>
+        <p>Big flavour, fresh ingredients and feel-good meals — delivered to your door without the fuss.</p>
+        <div class="hero-actions">
+          <a class="button button-dark" href="#menu">Explore the menu <span>↗</span></a>
+          <div class="delivery-note"><span class="delivery-icon">◷</span><span><b>25–35 min</b><small>average delivery</small></span></div>
+        </div>
+        <div class="hero-proof"><div class="avatar-stack"><i>☺</i><i>✿</i><i>♧</i></div><span><b>4.9/5</b> from 2,000+ happy bites</span></div>
+      </div>
+      <div class="hero-art">
+        <div class="hero-image-wrap"><img src="images/hero-bowl.svg" alt="Colourful green goddess grain bowl"></div>
+        <div class="floating-tag tag-top"><span>🌱</span> Fresh, never frozen</div>
+        <div class="floating-tag tag-bottom"><span class="tag-star">✳</span><span><b>Made with care</b><small>Every single order</small></span></div>
+        <span class="decor decor-one">✳</span><span class="decor decor-two">·</span>
+      </div>
+    </section>
+
+    <section class="menu-section section-pad" id="menu">
+      <div class="section-heading">
+        <div><div class="eyebrow">THE GOOD STUFF</div><h2>What sounds <em>delicious?</em></h2></div>
+        <a class="text-link" href="#menu">View full menu <span>↗</span></a>
+      </div>
+      <div class="menu-toolbar">
+        <div class="categories" id="categories" aria-label="Filter menu by category">
+          <button class="category active" data-category="all">Everything <span>08</span></button>
+          <button class="category" data-category="bowls">Bowls</button>
+          <button class="category" data-category="mains">Mains</button>
+          <button class="category" data-category="sides">Sides</button>
+          <button class="category" data-category="drinks">Drinks</button>
+        </div>
+        <label class="search-box"><span>⌕</span><input type="search" id="searchInput" placeholder="Find your craving..." aria-label="Search menu"></label>
+      </div>
+      <div class="featured-label"><span></span> CUSTOMER FAVOURITES <span></span></div>
+      <div class="food-grid" id="foodGrid">
+        <article class="food-card" data-category="bowls" data-name="Green goddess bowl">
+          <div class="food-photo photo-green"><span class="food-badge">BESTSELLER</span><img src="images/green-goddess.svg" alt="Green Goddess Bowl"></div>
+          <div class="food-info"><div class="food-title"><h3>Green Goddess Bowl</h3><span class="rating">★ 4.9</span></div><p>Avocado, herby quinoa, cucumber & lemon tahini.</p><div class="food-bottom"><b>₹249</b><button class="add-button" data-item="Green Goddess Bowl" data-price="249" aria-label="Add Green Goddess Bowl">+</button></div></div>
+        </article>
+        <article class="food-card" data-category="mains" data-name="Paneer pesto melt">
+          <div class="food-photo photo-yellow"><span class="food-badge badge-new">NEW DROP</span><img src="images/paneer-melt.svg" alt="Paneer Pesto Melt"></div>
+          <div class="food-info"><div class="food-title"><h3>Paneer Pesto Melt</h3><span class="rating">★ 4.8</span></div><p>Grilled paneer, basil pesto & stretchy cheese.</p><div class="food-bottom"><b>₹219</b><button class="add-button" data-item="Paneer Pesto Melt" data-price="219" aria-label="Add Paneer Pesto Melt">+</button></div></div>
+        </article>
+        <article class="food-card" data-category="bowls" data-name="Rainbow crunch bowl">
+          <div class="food-photo photo-pink"><img src="images/rainbow-bowl.svg" alt="Rainbow Crunch Bowl"></div>
+          <div class="food-info"><div class="food-title"><h3>Rainbow Crunch Bowl</h3><span class="rating">★ 4.9</span></div><p>Crunchy veggies, brown rice & ginger dressing.</p><div class="food-bottom"><b>₹229</b><button class="add-button" data-item="Rainbow Crunch Bowl" data-price="229" aria-label="Add Rainbow Crunch Bowl">+</button></div></div>
+        </article>
+        <article class="food-card" data-category="drinks" data-name="Mint matcha cooler">
+          <div class="food-photo photo-mint"><img src="images/matcha.svg" alt="Mint Matcha Cooler"></div>
+          <div class="food-info"><div class="food-title"><h3>Mint Matcha Cooler</h3><span class="rating">★ 4.7</span></div><p>Bright matcha, fresh mint & a splash of lime.</p><div class="food-bottom"><b>₹149</b><button class="add-button" data-item="Mint Matcha Cooler" data-price="149" aria-label="Add Mint Matcha Cooler">+</button></div></div>
+        </article>
+        <article class="food-card" data-category="mains" data-name="Smoky mushroom toast">
+          <div class="food-photo photo-lilac"><img src="images/mushroom-toast.svg" alt="Smoky Mushroom Toast"></div>
+          <div class="food-info"><div class="food-title"><h3>Smoky Mushroom Toast</h3><span class="rating">★ 4.8</span></div><p>Sourdough, garlic mushrooms & whipped feta.</p><div class="food-bottom"><b>₹199</b><button class="add-button" data-item="Smoky Mushroom Toast" data-price="199" aria-label="Add Smoky Mushroom Toast">+</button></div></div>
+        </article>
+        <article class="food-card" data-category="sides" data-name="Crispy sweet potato">
+          <div class="food-photo photo-orange"><img src="images/sweet-potato.svg" alt="Crispy Sweet Potato"></div>
+          <div class="food-info"><div class="food-title"><h3>Crispy Sweet Potato</h3><span class="rating">★ 4.6</span></div><p>Oven-crisp wedges with a cool green dip.</p><div class="food-bottom"><b>₹129</b><button class="add-button" data-item="Crispy Sweet Potato" data-price="129" aria-label="Add Crispy Sweet Potato">+</button></div></div>
+        </article>
+        <article class="food-card" data-category="sides" data-name="Little garden salad">
+          <div class="food-photo photo-green"><img src="images/garden-salad.svg" alt="Little Garden Salad"></div>
+          <div class="food-info"><div class="food-title"><h3>Little Garden Salad</h3><span class="rating">★ 4.7</span></div><p>Seasonal greens, cherry tomato & seeds.</p><div class="food-bottom"><b>₹159</b><button class="add-button" data-item="Little Garden Salad" data-price="159" aria-label="Add Little Garden Salad">+</button></div></div>
+        </article>
+        <article class="food-card" data-category="drinks" data-name="Berry basil fizz">
+          <div class="food-photo photo-pink"><img src="images/berry-fizz.svg" alt="Berry Basil Fizz"></div>
+          <div class="food-info"><div class="food-title"><h3>Berry Basil Fizz</h3><span class="rating">★ 4.8</span></div><p>Real berries, basil leaves & sparkling water.</p><div class="food-bottom"><b>₹139</b><button class="add-button" data-item="Berry Basil Fizz" data-price="139" aria-label="Add Berry Basil Fizz">+</button></div></div>
+        </article>
+      </div>
+      <p class="no-results" id="noResults" hidden>No bites found. Try another search 🌿</p>
+    </section>
+
+    <section class="promise section-pad" id="about">
+      <div class="promise-art"><div class="promise-circle"><span>✳</span><b>GOOD FOOD<br>SHOULD FEEL<br>GOOD.</b><small>Since day one • 2026</small></div><span class="leaf leaf-a">❧</span><span class="leaf leaf-b">❧</span></div>
+      <div class="promise-copy"><div class="eyebrow">A FRESH TAKE ON TAKEAWAY</div><h2>Eat well.<br>Feel <em>even better.</em></h2><p>We keep things simple: seasonal produce, local partners and recipes that put flavour first. Every meal is made fresh when you order.</p><div class="promise-points"><div><span>✳</span><b>Fresh ingredients</b><small>Picked for flavour, not shelf life.</small></div><div><span>♧</span><b>Thoughtful choices</b><small>More plants. Less packaging.</small></div></div></div>
+    </section>
+
+    <section class="how-section section-pad" id="how"><div class="section-heading"><div><div class="eyebrow">THREE LITTLE STEPS</div><h2>Good food is <em>on its way.</em></h2></div></div><div class="steps"><div class="step"><span class="step-number">01</span><div class="step-icon">⌕</div><h3>Find your favourite</h3><p>Browse the menu and pick what makes you happy.</p></div><div class="step"><span class="step-number">02</span><div class="step-icon">＋</div><h3>Make it yours</h3><p>Add your picks to the bag. No complicated decisions.</p></div><div class="step"><span class="step-number">03</span><div class="step-icon">♧</div><h3>Enjoy the good stuff</h3><p>We make it fresh and bring it right to your door.</p></div></div></section>
+  </main>
+
+  <footer class="footer"><a class="brand footer-brand" href="#"><span class="brand-mark">s<span>+</span></span><span class="brand-name">sprout<span>&</span>spoon</span></a><p>Fresh food. Fresh perspective. 🌱</p><span>© 2026 Sprout & Spoon. Made with a little extra care.</span></footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <aside class="cart-panel" id="cartPanel" aria-label="Shopping bag" aria-hidden="true">
+    <div class="cart-head"><div><small>YOUR ORDER</small><h2>Good choices.</h2></div><button id="closeCart" aria-label="Close bag">×</button></div>
+    <div class="cart-items" id="cartItems"><p class="empty-cart">Your bag is looking a little empty.<br>Let's fix that 🌿</p></div>
+    <div class="cart-total"><span>Subtotal</span><b id="cartTotal">₹0</b></div>
+    <button class="checkout-button" id="checkoutButton">Continue to checkout <span>→</span></button>
+    <small class="demo-note">Demo website — checkout is not connected.</small>
+  </aside>
+  <div class="cart-backdrop" id="cartBackdrop"></div>
+  <script src="script.js"></script>
+</body>
+</html>
